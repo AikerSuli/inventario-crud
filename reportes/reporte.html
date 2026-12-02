@@ -1,0 +1,1997 @@
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+ <title>Reporte de pruebas - Inventario CRUD</title>
+ <link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c439bdbc7bade3d85af3b90e9e69c30ebc87445f/commons/img/logo.png">
+ <link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c439bdbc7bade3d85af3b90e9e69c30ebc87445f/commons/img/logo.png">
+ <link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@78fa5a2421587b8228150e93142e5ba97178e85b/spark/css/spark-style.css" rel="stylesheet" />
+ <link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+ <script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@78fa5a2421587b8228150e93142e5ba97178e85b/spark/js/jsontree.js"></script>
+ <style></style>
+</head>
+<body class="spa  standard">
+ <div class="app">
+  <div class="layout">
+   <div class="header navbar">
+ <div class="vheader">
+  <div class="nav-logo">
+   <a href="#">
+	 <div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c43b89d03a7c43dae8bb8f0f078bad1997af6b3b/commons/img/logo.png')"></div>
+   </a>
+  </div>
+  <ul class="nav-left">
+   <li class="search-box">
+	<a class="search-toggle" href="#"><i class="search-icon fa fa-search"></i><i class="search-icon-close fa fa-close"></i></a>
+   </li>
+   <li class="search-input">
+    <input id="search-tests" class="form-control" type="text" placeholder="Search...">
+   </li>
+  </ul>
+  <ul class="nav-right">
+   <li class="m-r-10"><a href="#"><span class="badge badge-primary">Pruebas automatizadas con Selenium y C#</span></a></li>
+   <li class="m-r-10">
+    <a href="#"><span class="badge badge-primary">12/02/2026 01:25:24</span></a>
+   </li>
+  </ul>
+ </div>
+</div>
+   <div class="side-nav">
+ <div class="side-nav-inner">
+  <ul class="side-nav-menu">
+   <li class="nav-item dropdown" onclick="toggleView('test-view')">
+    <a id="nav-test" class="dropdown-toggle" href="#">
+     <span class="ico"><i class="fa fa-list"></i></span>
+    </a>
+   </li>
+    <li class="nav-item dropdown" onclick="toggleView('category-view')">
+     <a id="nav-category" class="dropdown-toggle" href="#">
+      <span class="ico"><i class="fa fa-tag"></i></span>
+     </a>
+    </li>
+   <li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+    <a id="nav-dashboard" class="dropdown-toggle" href="#">
+     <span class="ico"><i class="fa fa-bar-chart"></i></span>
+    </a>
+   </li>
+  </ul>
+ </div>
+</div>
+
+   <div class="vcontainer">
+    <div class="main-content">
+     
+
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+      <ul class="tools pull-left">
+        <li><a href="#"><span class="font-size-14">Tests</span></a></li>
+      </ul>
+      <ul class="tools text-right">
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+          <ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+ <a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>             <div class="dropdown-divider"></div>
+            <a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-tag"></i></a>
+          <ul id="tag-toggle" class="dropdown-menu dropdown-md p-v-0">
+ <a class="dropdown-item" href="#">Negativa</a>  <a class="dropdown-item" href="#">Límites</a>  <a class="dropdown-item" href="#">Camino feliz</a>           </ul>
+        </li>
+      </ul>
+    </div>
+    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item" status="pass" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">HU-01 · Inicio de sesión</p>
+            <p class="text-sm">
+              <span>01:25:24</span> / <span>8277.39 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">HU-01 · Inicio de sesión</h5>
+                  <span class='badge badge-success'>12/02/2026 01:25:24</span>
+                  <span class='badge badge-danger'>12/02/2026 01:25:32</span>
+                  <span class='badge badge-default'>8277.39 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+  <div class="mt-4">
+  <div class="accordion">
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1615.7</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="2">CP01_LoginCorrecto</div>
+              <div class="desc">Con usuario y contraseña correctos se entra al inventario</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Camino feliz</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:25</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP01_LoginCorrecto.png' src="capturas/CP01_LoginCorrecto.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>785.5</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="3">CP02_ClaveIncorrecta</div>
+              <div class="desc">Con una contraseña incorrecta se muestra un error y no se entra</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Negativa</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:26</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP02_ClaveIncorrecta.png' src="capturas/CP02_ClaveIncorrecta.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1179.5</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="4">CP03a_Usuario de 2 caracteres (bajo el mínimo)</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Límites</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:27</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP03a_Usuario_de_2_caracteres__bajo_el_minimo_.png' src="capturas/CP03a_Usuario_de_2_caracteres__bajo_el_minimo_.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>723.46</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="5">CP03b_Usuario de 3 caracteres (mínimo permitido)</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Límites</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:28</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP03b_Usuario_de_3_caracteres__minimo_permitido_.png' src="capturas/CP03b_Usuario_de_3_caracteres__minimo_permitido_.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>730.4</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="6">CP03c_Usuario de 21 caracteres (sobre el máximo)</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Límites</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:29</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP03c_Usuario_de_21_caracteres__sobre_el_maximo_.png' src="capturas/CP03c_Usuario_de_21_caracteres__sobre_el_maximo_.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>752.51</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="7">CP03d_Contraseña de 5 caracteres (bajo el mínimo)</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Límites</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:30</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP03d_Contrasena_de_5_caracteres__bajo_el_minimo_.png' src="capturas/CP03d_Contrasena_de_5_caracteres__bajo_el_minimo_.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1154.26</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="8">CP03e_Contraseña de 6 caracteres (mínimo permitido)</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Límites</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:31</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP03e_Contrasena_de_6_caracteres__minimo_permitido_.png' src="capturas/CP03e_Contrasena_de_6_caracteres__minimo_permitido_.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>757.21</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="9">CP03f_Contraseña de 21 caracteres (sobre el máximo)</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Límites</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:32</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP03f_Contrasena_de_21_caracteres__sobre_el_maximo_.png' src="capturas/CP03f_Contrasena_de_21_caracteres__sobre_el_maximo_.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+  </div>
+</div> 
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="10"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">HU-02 · Crear producto</p>
+            <p class="text-sm">
+              <span>01:25:32</span> / <span>15847.06 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">HU-02 · Crear producto</h5>
+                  <span class='badge badge-success'>12/02/2026 01:25:32</span>
+                  <span class='badge badge-danger'>12/02/2026 01:25:48</span>
+                  <span class='badge badge-default'>15847.06 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=10</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+  <div class="mt-4">
+  <div class="accordion">
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1562.62</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="11">CP04_CrearProductoValido</div>
+              <div class="desc">Un producto con datos válidos se agrega a la tabla</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Camino feliz</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:34</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP04_CrearProductoValido.png' src="capturas/CP04_CrearProductoValido.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1288.72</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="12">CP05_CamposVacios</div>
+              <div class="desc">Con el formulario vacío se muestra un error y no se crea nada</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Negativa</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:35</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP05_CamposVacios.png' src="capturas/CP05_CamposVacios.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1453.39</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="13">CP06a_Nombre de 1 carácter (bajo el mínimo)</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Límites</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:36</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP06a_Nombre_de_1_caracter__bajo_el_minimo_.png' src="capturas/CP06a_Nombre_de_1_caracter__bajo_el_minimo_.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1374.4</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="14">CP06b_Nombre de 2 caracteres (mínimo permitido)</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Límites</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:38</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP06b_Nombre_de_2_caracteres__minimo_permitido_.png' src="capturas/CP06b_Nombre_de_2_caracteres__minimo_permitido_.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1396.36</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="15">CP06c_Nombre de 50 caracteres (máximo permitido)</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Límites</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:39</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP06c_Nombre_de_50_caracteres__maximo_permitido_.png' src="capturas/CP06c_Nombre_de_50_caracteres__maximo_permitido_.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1401.22</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="16">CP06d_Nombre de 51 caracteres (sobre el máximo)</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Límites</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:41</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP06d_Nombre_de_51_caracteres__sobre_el_maximo_.png' src="capturas/CP06d_Nombre_de_51_caracteres__sobre_el_maximo_.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1431.59</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="17">CP06e_Precio 0 (bajo el mínimo)</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Límites</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:42</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP06e_Precio_0__bajo_el_minimo_.png' src="capturas/CP06e_Precio_0__bajo_el_minimo_.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1913.19</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="18">CP06f_Precio 0.01 (mínimo permitido)</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Límites</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:44</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP06f_Precio_0.01__minimo_permitido_.png' src="capturas/CP06f_Precio_0.01__minimo_permitido_.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1399.91</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="19">CP06g_Precio 100000 (máximo permitido)</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Límites</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:46</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP06g_Precio_100000__maximo_permitido_.png' src="capturas/CP06g_Precio_100000__maximo_permitido_.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1891.4</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="20">CP06h_Precio 100000.01 (sobre el máximo)</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Límites</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:48</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP06h_Precio_100000.01__sobre_el_maximo_.png' src="capturas/CP06h_Precio_100000.01__sobre_el_maximo_.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+  </div>
+</div> 
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="21"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">HU-03 · Consultar productos</p>
+            <p class="text-sm">
+              <span>01:25:48</span> / <span>3892.94 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">HU-03 · Consultar productos</h5>
+                  <span class='badge badge-success'>12/02/2026 01:25:48</span>
+                  <span class='badge badge-danger'>12/02/2026 01:25:52</span>
+                  <span class='badge badge-default'>3892.94 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=21</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+  <div class="mt-4">
+  <div class="accordion">
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1326.58</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="22">CP07_VerListaDeProductos</div>
+              <div class="desc">Al iniciar sesión se ven los productos registrados</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Camino feliz</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:49</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP07_VerListaDeProductos.png' src="capturas/CP07_VerListaDeProductos.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>549.34</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="23">CP08_EntrarSinIniciarSesion</div>
+              <div class="desc">Sin iniciar sesión no se puede ver el inventario: redirige al login</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Negativa</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:50</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP08_EntrarSinIniciarSesion.png' src="capturas/CP08_EntrarSinIniciarSesion.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1861.21</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="24">CP09_ListaVacia</div>
+              <div class="desc">Con 0 productos (límite inferior) se muestra el aviso de lista vacía</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Límites</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:52</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP09_ListaVacia.png' src="capturas/CP09_ListaVacia.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+  </div>
+</div> 
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="25"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">HU-04 · Editar producto</p>
+            <p class="text-sm">
+              <span>01:25:52</span> / <span>9454.14 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">HU-04 · Editar producto</h5>
+                  <span class='badge badge-success'>12/02/2026 01:25:52</span>
+                  <span class='badge badge-danger'>12/02/2026 01:26:01</span>
+                  <span class='badge badge-default'>9454.14 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=25</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+  <div class="mt-4">
+  <div class="accordion">
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1438.37</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="26">CP10_EditarStock</div>
+              <div class="desc">Editar el stock de un producto actualiza la tabla</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Camino feliz</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:53</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP10_EditarStock.png' src="capturas/CP10_EditarStock.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1487.39</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="27">CP11_NombreVacio</div>
+              <div class="desc">Dejar el nombre vacío muestra un error y el producto no cambia</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Negativa</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:55</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP11_NombreVacio.png' src="capturas/CP11_NombreVacio.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1486.52</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="28">CP12a_Stock -1 (bajo el mínimo)</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Límites</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:56</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP12a_Stock_-1__bajo_el_minimo_.png' src="capturas/CP12a_Stock_-1__bajo_el_minimo_.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1363.58</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="29">CP12b_Stock 0 (mínimo permitido)</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Límites</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:25:58</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP12b_Stock_0__minimo_permitido_.png' src="capturas/CP12b_Stock_0__minimo_permitido_.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1888.07</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="30">CP12c_Stock 10000 (máximo permitido)</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Límites</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:26:00</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP12c_Stock_10000__maximo_permitido_.png' src="capturas/CP12c_Stock_10000__maximo_permitido_.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1388.33</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="31">CP12d_Stock 10001 (sobre el máximo)</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Límites</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:26:01</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP12d_Stock_10001__sobre_el_maximo_.png' src="capturas/CP12d_Stock_10001__sobre_el_maximo_.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+  </div>
+</div> 
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="32"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">HU-05 · Eliminar producto</p>
+            <p class="text-sm">
+              <span>01:26:01</span> / <span>5017.8 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">HU-05 · Eliminar producto</h5>
+                  <span class='badge badge-success'>12/02/2026 01:26:01</span>
+                  <span class='badge badge-danger'>12/02/2026 01:26:06</span>
+                  <span class='badge badge-default'>5017.8 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=32</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+  <div class="mt-4">
+  <div class="accordion">
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1287.88</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="33">CP13_EliminarConConfirmacion</div>
+              <div class="desc">Al confirmar la eliminación, el producto desaparece de la tabla</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Camino feliz</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:26:03</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP13_EliminarConConfirmacion.png' src="capturas/CP13_EliminarConConfirmacion.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1265.04</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="34">CP14_CancelarEliminacion</div>
+              <div class="desc">Si se cancela la confirmación, el producto no se elimina</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Negativa</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:26:04</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP14_CancelarEliminacion.png' src="capturas/CP14_CancelarEliminacion.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>2298.23</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="35">CP15_EliminarPrimeroYUltimo</div>
+              <div class="desc">Eliminar el primer y el último producto de la lista (extremos de la tabla)</div>
+            <div class="node-attr">
+                 <span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> Límites</span> 
+            </div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Dec 02, 2026 01:26:06</td>
+        <td>
+La prueba pasó correctamente.
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='capturas/CP15_EliminarPrimeroYUltimo.png' src="capturas/CP15_EliminarPrimeroYUltimo.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+  </div>
+</div> 
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="test-content scrollable">
+    <div class="test-content-tools">
+      <ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+    </div>
+    <div class="test-content-detail"><div class="detail-body"></div></div>
+  </div>
+</div>
+
+
+<div class="test-wrapper row view category-view attributes-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+      <ul class="tools pull-left"><li><a href=""><span class="font-size-14">Category</span></a></li></ul>
+      <ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">3</span></a></li></ul>
+    </div>
+    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item">
+          <div class="test-detail">
+            <span class="meta">
+ <span class='badge log pass-bg'>5</span>             </span>
+            <p class="name">Negativa</p>
+            <p class="duration text-sm">5 tests</p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="info">
+              <h4>Negativa</h4>
+ <span status="pass" class='badge log pass-bg'>5 passed</span>             </div>
+            <table class='table table-sm mt-4'>
+              <thead>
+                <tr>
+                  <th class="status-col">Status</th>
+                  <th class="timestamp-col">Timestamp</th>
+                  <th>TestName</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:25</td>
+                  <td>
+                    <a href="#" class="linked" test-id='1' id='3'>CP02_ClaveIncorrecta</a>
+                    <div><span class="badge badge-default">HU-01 · Inicio de sesión.CP02_ClaveIncorrecta</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:34</td>
+                  <td>
+                    <a href="#" class="linked" test-id='10' id='12'>CP05_CamposVacios</a>
+                    <div><span class="badge badge-default">HU-02 · Crear producto.CP05_CamposVacios</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:49</td>
+                  <td>
+                    <a href="#" class="linked" test-id='21' id='23'>CP08_EntrarSinIniciarSesion</a>
+                    <div><span class="badge badge-default">HU-03 · Consultar productos.CP08_EntrarSinIniciarSesion</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:53</td>
+                  <td>
+                    <a href="#" class="linked" test-id='25' id='27'>CP11_NombreVacio</a>
+                    <div><span class="badge badge-default">HU-04 · Editar producto.CP11_NombreVacio</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:26:03</td>
+                  <td>
+                    <a href="#" class="linked" test-id='32' id='34'>CP14_CancelarEliminacion</a>
+                    <div><span class="badge badge-default">HU-05 · Eliminar producto.CP14_CancelarEliminacion</span></div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </li>
+        <li class="test-item">
+          <div class="test-detail">
+            <span class="meta">
+ <span class='badge log pass-bg'>20</span>             </span>
+            <p class="name">Límites</p>
+            <p class="duration text-sm">20 tests</p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="info">
+              <h4>Límites</h4>
+ <span status="pass" class='badge log pass-bg'>20 passed</span>             </div>
+            <table class='table table-sm mt-4'>
+              <thead>
+                <tr>
+                  <th class="status-col">Status</th>
+                  <th class="timestamp-col">Timestamp</th>
+                  <th>TestName</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:26</td>
+                  <td>
+                    <a href="#" class="linked" test-id='1' id='4'>CP03a_Usuario de 2 caracteres (bajo el mínimo)</a>
+                    <div><span class="badge badge-default">HU-01 · Inicio de sesión.CP03a_Usuario de 2 caracteres (bajo el mínimo)</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:27</td>
+                  <td>
+                    <a href="#" class="linked" test-id='1' id='5'>CP03b_Usuario de 3 caracteres (mínimo permitido)</a>
+                    <div><span class="badge badge-default">HU-01 · Inicio de sesión.CP03b_Usuario de 3 caracteres (mínimo permitido)</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:28</td>
+                  <td>
+                    <a href="#" class="linked" test-id='1' id='6'>CP03c_Usuario de 21 caracteres (sobre el máximo)</a>
+                    <div><span class="badge badge-default">HU-01 · Inicio de sesión.CP03c_Usuario de 21 caracteres (sobre el máximo)</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:29</td>
+                  <td>
+                    <a href="#" class="linked" test-id='1' id='7'>CP03d_Contraseña de 5 caracteres (bajo el mínimo)</a>
+                    <div><span class="badge badge-default">HU-01 · Inicio de sesión.CP03d_Contraseña de 5 caracteres (bajo el mínimo)</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:30</td>
+                  <td>
+                    <a href="#" class="linked" test-id='1' id='8'>CP03e_Contraseña de 6 caracteres (mínimo permitido)</a>
+                    <div><span class="badge badge-default">HU-01 · Inicio de sesión.CP03e_Contraseña de 6 caracteres (mínimo permitido)</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:31</td>
+                  <td>
+                    <a href="#" class="linked" test-id='1' id='9'>CP03f_Contraseña de 21 caracteres (sobre el máximo)</a>
+                    <div><span class="badge badge-default">HU-01 · Inicio de sesión.CP03f_Contraseña de 21 caracteres (sobre el máximo)</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:35</td>
+                  <td>
+                    <a href="#" class="linked" test-id='10' id='13'>CP06a_Nombre de 1 carácter (bajo el mínimo)</a>
+                    <div><span class="badge badge-default">HU-02 · Crear producto.CP06a_Nombre de 1 carácter (bajo el mínimo)</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:37</td>
+                  <td>
+                    <a href="#" class="linked" test-id='10' id='14'>CP06b_Nombre de 2 caracteres (mínimo permitido)</a>
+                    <div><span class="badge badge-default">HU-02 · Crear producto.CP06b_Nombre de 2 caracteres (mínimo permitido)</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:38</td>
+                  <td>
+                    <a href="#" class="linked" test-id='10' id='15'>CP06c_Nombre de 50 caracteres (máximo permitido)</a>
+                    <div><span class="badge badge-default">HU-02 · Crear producto.CP06c_Nombre de 50 caracteres (máximo permitido)</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:39</td>
+                  <td>
+                    <a href="#" class="linked" test-id='10' id='16'>CP06d_Nombre de 51 caracteres (sobre el máximo)</a>
+                    <div><span class="badge badge-default">HU-02 · Crear producto.CP06d_Nombre de 51 caracteres (sobre el máximo)</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:41</td>
+                  <td>
+                    <a href="#" class="linked" test-id='10' id='17'>CP06e_Precio 0 (bajo el mínimo)</a>
+                    <div><span class="badge badge-default">HU-02 · Crear producto.CP06e_Precio 0 (bajo el mínimo)</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:42</td>
+                  <td>
+                    <a href="#" class="linked" test-id='10' id='18'>CP06f_Precio 0.01 (mínimo permitido)</a>
+                    <div><span class="badge badge-default">HU-02 · Crear producto.CP06f_Precio 0.01 (mínimo permitido)</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:44</td>
+                  <td>
+                    <a href="#" class="linked" test-id='10' id='19'>CP06g_Precio 100000 (máximo permitido)</a>
+                    <div><span class="badge badge-default">HU-02 · Crear producto.CP06g_Precio 100000 (máximo permitido)</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:46</td>
+                  <td>
+                    <a href="#" class="linked" test-id='10' id='20'>CP06h_Precio 100000.01 (sobre el máximo)</a>
+                    <div><span class="badge badge-default">HU-02 · Crear producto.CP06h_Precio 100000.01 (sobre el máximo)</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:50</td>
+                  <td>
+                    <a href="#" class="linked" test-id='21' id='24'>CP09_ListaVacia</a>
+                    <div><span class="badge badge-default">HU-03 · Consultar productos.CP09_ListaVacia</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:55</td>
+                  <td>
+                    <a href="#" class="linked" test-id='25' id='28'>CP12a_Stock -1 (bajo el mínimo)</a>
+                    <div><span class="badge badge-default">HU-04 · Editar producto.CP12a_Stock -1 (bajo el mínimo)</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:57</td>
+                  <td>
+                    <a href="#" class="linked" test-id='25' id='29'>CP12b_Stock 0 (mínimo permitido)</a>
+                    <div><span class="badge badge-default">HU-04 · Editar producto.CP12b_Stock 0 (mínimo permitido)</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:58</td>
+                  <td>
+                    <a href="#" class="linked" test-id='25' id='30'>CP12c_Stock 10000 (máximo permitido)</a>
+                    <div><span class="badge badge-default">HU-04 · Editar producto.CP12c_Stock 10000 (máximo permitido)</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:26:00</td>
+                  <td>
+                    <a href="#" class="linked" test-id='25' id='31'>CP12d_Stock 10001 (sobre el máximo)</a>
+                    <div><span class="badge badge-default">HU-04 · Editar producto.CP12d_Stock 10001 (sobre el máximo)</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:26:04</td>
+                  <td>
+                    <a href="#" class="linked" test-id='32' id='35'>CP15_EliminarPrimeroYUltimo</a>
+                    <div><span class="badge badge-default">HU-05 · Eliminar producto.CP15_EliminarPrimeroYUltimo</span></div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </li>
+        <li class="test-item">
+          <div class="test-detail">
+            <span class="meta">
+ <span class='badge log pass-bg'>5</span>             </span>
+            <p class="name">Camino feliz</p>
+            <p class="duration text-sm">5 tests</p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="info">
+              <h4>Camino feliz</h4>
+ <span status="pass" class='badge log pass-bg'>5 passed</span>             </div>
+            <table class='table table-sm mt-4'>
+              <thead>
+                <tr>
+                  <th class="status-col">Status</th>
+                  <th class="timestamp-col">Timestamp</th>
+                  <th>TestName</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:24</td>
+                  <td>
+                    <a href="#" class="linked" test-id='1' id='2'>CP01_LoginCorrecto</a>
+                    <div><span class="badge badge-default">HU-01 · Inicio de sesión.CP01_LoginCorrecto</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:32</td>
+                  <td>
+                    <a href="#" class="linked" test-id='10' id='11'>CP04_CrearProductoValido</a>
+                    <div><span class="badge badge-default">HU-02 · Crear producto.CP04_CrearProductoValido</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:48</td>
+                  <td>
+                    <a href="#" class="linked" test-id='21' id='22'>CP07_VerListaDeProductos</a>
+                    <div><span class="badge badge-default">HU-03 · Consultar productos.CP07_VerListaDeProductos</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:25:52</td>
+                  <td>
+                    <a href="#" class="linked" test-id='25' id='26'>CP10_EditarStock</a>
+                    <div><span class="badge badge-default">HU-04 · Editar producto.CP10_EditarStock</span></div>
+                  </td>
+                </tr>
+                <tr class="tag-test-status" status="pass">
+                  <td><span class="badge log pass-bg">Pass</span></td>
+                  <td>01:26:01</td>
+                  <td>
+                    <a href="#" class="linked" test-id='32' id='33'>CP13_EliminarConConfirmacion</a>
+                    <div><span class="badge badge-default">HU-05 · Eliminar producto.CP13_EliminarConConfirmacion</span></div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="test-content scrollable">
+    <div class="test-content-detail">
+      <div class="detail-body"></div>
+    </div>
+  </div>
+</div>
+     
+
+<div class="container-fluid p-4 view dashboard-view">
+  <div class="row">
+    <div class="col-md-3">
+      <div class="card"><div class="card-body">
+          <p class="m-b-0">Started</p>
+          <h3>12/02/2026 01:25:24</h3>
+      </div></div>
+    </div>
+    <div class="col-md-3">
+      <div class="card"><div class="card-body">
+          <p class="m-b-0">Ended</p>
+          <h3>12/02/2026 01:26:07</h3>
+      </div></div>
+    </div>
+    <div class="col-md-3">
+      <div class="card"><div class="card-body">
+          <p class="m-b-0 text-pass">Tests Passed</p>
+          <h3>5</h3>
+      </div></div>
+    </div>
+    <div class="col-md-3">
+      <div class="card"><div class="card-body">
+          <p class="m-b-0 text-fail">Tests Failed</p>
+          <h3>0</h3>
+      </div></div>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-md-4">
+      <div class="card">
+        <div class="card-header">
+          <h6 class="card-title">Tests</h6>
+        </div>
+        <div class="card-body">
+          <div class="">
+            <canvas id='parent-analysis' width='115' height='90'></canvas>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div><small data-tooltip='1%'>
+            <b>5</b> tests passed
+            </small>
+          </div>
+          <div>
+            <small data-tooltip='0%'><b>0</b> tests failed, 
+            <b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+            </small>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card">
+        <div class="card-header">
+          <h6 class="card-title">Steps</h6>
+        </div>
+        <div class="card-body">
+          <div class="">
+            <canvas id='child-analysis' width='115' height='90'></canvas>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div><small data-tooltip='1%'><b>30</b> steps passed</small></div>
+          <div>
+            <small data-tooltip='0%'><b>0</b> steps failed, 
+            <b>0</b> skipped, <b data-tooltip='%'>0</b> others
+            </small>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card">
+        <div class="card-header">
+          <h6 class="card-title">Log events</h6>
+        </div>
+        <div class="card-body">
+          <div class="">
+            <canvas id='events-analysis' width='115' height='90'></canvas>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div><small data-tooltip='1%'><b>30</b> events passed</small></div>
+          <div>
+            <small data-tooltip='0%'><b>0</b> events failed, 
+            <b data-tooltip='%'>0</b> others
+            </small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="row"><div class="col-md-12">
+    <div class="card"><div class="card-header"><p>Timeline</p></div>
+      <div class="card-body pt-0"><div>
+        <canvas id="timeline" height="120"></canvas>
+      </div></div>
+    </div>
+  </div></div>
+  <script>
+	var timeline = { "HU-01 · Inicio de sesión":8277.3885,"HU-02 · Crear producto":15847.0572,"HU-03 · Consultar productos":3892.9442,"HU-04 · Editar producto":9454.1374,"HU-05 · Eliminar producto":5017.8007 };
+  </script>
+  <div class="row">
+    <div class="col-md-4 category-container">
+      <div class="card">
+        <div class="card-header"><p>Tags</p></div>
+        <div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+          <thead><tr class="bg-gray"><th>Name</th><th>Passed</th><th>Failed</th><th>Skipped</th><th>Others</th><th>Passed %</th></tr></thead><tbody>
+            <tr>
+              <td>Negativa</td>
+              <td>5</td>
+              <td>0</td>
+              <td>0</td>
+              <td>0</td>
+              <td>100%</td>
+            </tr>
+            <tr>
+              <td>Límites</td>
+              <td>20</td>
+              <td>0</td>
+              <td>0</td>
+              <td>0</td>
+              <td>100%</td>
+            </tr>
+            <tr>
+              <td>Camino feliz</td>
+              <td>5</td>
+              <td>0</td>
+              <td>0</td>
+              <td>0</td>
+              <td>100%</td>
+            </tr>
+          </tbody>
+        </table></div>
+      </div>
+    </div>
+      <div class="col-md-4 sysenv-container">
+      <div class="card">
+        <div class="card-header"><p>System/Environment</p></div>
+        <div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+          <thead><tr class="bg-gray"><th>Name</th><th>Value</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Aplicación</td>
+              <td>Inventario CRUD (Node.js + Express)</td>
+            </tr>
+            <tr>
+              <td>Herramientas</td>
+              <td>Selenium WebDriver + NUnit + C#</td>
+            </tr>
+            <tr>
+              <td>Navegador</td>
+              <td>Google Chrome</td>
+            </tr>
+          </tbody>
+        </table></div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  var statusGroup = {
+    parentCount: 5,
+    childCount: 30,
+    grandChildCount: 0,
+    eventsCount: 30,
+
+passParent:5,failParent:0,warningParent:0,skipParent:0,    
+passChild:30,failChild:0,warningChild:0,skipChild:0,infoChild:0,    
+passGrandChild:0,failGrandChild:0,warningGrandChild:0,skipGrandChild:0,infoGrandChild:0,    
+passEvents:30,failEvents:0,warningEvents:0,skipEvents:0,infoEvents:0,  };
+</script>
+
+    </div>
+   </div>
+  </div>
+ </div>
+ <script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c439bdbc7bade3d85af3b90e9e69c30ebc87445f/spark/js/spark-script.js"></script>
+<script type='text/javascript'></script>
+</body>
+</html>
