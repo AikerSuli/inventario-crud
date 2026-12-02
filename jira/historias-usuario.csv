@@ -1,0 +1,82 @@
+Summary,Issue Type,Description,Labels,Labels
+HU-01 · Inicio de sesión,Story,"*Historia de usuario:* Como administrador del inventario, quiero iniciar sesión con mi usuario y contraseña, para acceder de forma segura a la gestión de productos.
+
+h3. Criterios de aceptación
+* Con el usuario ""admin"" y la contraseña ""Admin123"" se entra al inventario y se muestra ""Bienvenido, admin"".
+* El usuario acepta entre 3 y 20 caracteres.
+* La contraseña acepta entre 6 y 20 caracteres.
+
+h3. Criterios de rechazo
+* Si el usuario o la contraseña son incorrectos, se muestra ""Usuario o contraseña incorrectos"" y no se entra.
+* Si algún campo está vacío, se muestra ""Usuario y contraseña son obligatorios"".
+* Si el usuario tiene menos de 3 o más de 20 caracteres, se muestra ""El usuario debe tener entre 3 y 20 caracteres"".
+* Si la contraseña tiene menos de 6 o más de 20 caracteres, se muestra ""La contraseña debe tener entre 6 y 20 caracteres"".
+
+h3. Casos de prueba automatizados (Selenium + C#)
+||Caso||Tipo||Descripción||
+|CP01|Camino feliz|Login con usuario y contraseña correctos|
+|CP02|Negativa|Login con contraseña incorrecta|
+|CP03a-f|Límites|Usuario de 2, 3 y 21 caracteres; contraseña de 5, 6 y 21 caracteres|",selenium,pruebas-automatizadas
+HU-02 · Crear producto,Story,"*Historia de usuario:* Como administrador del inventario, quiero registrar productos nuevos, para mantener actualizado el inventario.
+
+h3. Criterios de aceptación
+* Con nombre, precio y stock válidos, el producto se agrega a la tabla y se muestra ""Producto creado correctamente"".
+* El nombre acepta entre 2 y 50 caracteres.
+* El precio acepta valores entre 0.01 y 100000.
+* El stock acepta números enteros entre 0 y 10000.
+
+h3. Criterios de rechazo
+* Si algún campo está vacío, se muestra ""Todos los campos son obligatorios"" y no se crea el producto.
+* Si el nombre tiene menos de 2 o más de 50 caracteres, se muestra ""El nombre debe tener entre 2 y 50 caracteres"".
+* Si el precio es menor a 0.01 o mayor a 100000, se muestra ""El precio debe estar entre 0.01 y 100000"".
+
+h3. Casos de prueba automatizados (Selenium + C#)
+||Caso||Tipo||Descripción||
+|CP04|Camino feliz|Crear un producto con datos válidos|
+|CP05|Negativa|Guardar con el formulario vacío|
+|CP06a-h|Límites|Nombre de 1, 2, 50 y 51 caracteres; precio 0, 0.01, 100000 y 100000.01|",selenium,pruebas-automatizadas
+HU-03 · Consultar productos,Story,"*Historia de usuario:* Como administrador del inventario, quiero ver la lista de productos registrados, para conocer el estado del inventario.
+
+h3. Criterios de aceptación
+* Al iniciar sesión se muestra una tabla con el ID, nombre, precio, stock y acciones de cada producto.
+* Si no hay productos, se muestra el aviso ""No hay productos registrados"".
+
+h3. Criterios de rechazo
+* Si se intenta entrar al inventario sin haber iniciado sesión, se redirige a la página de login y no se muestran los productos.
+
+h3. Casos de prueba automatizados (Selenium + C#)
+||Caso||Tipo||Descripción||
+|CP07|Camino feliz|Ver la lista de productos al iniciar sesión|
+|CP08|Negativa|Entrar al inventario sin iniciar sesión|
+|CP09|Límites|Lista vacía (0 productos)|",selenium,pruebas-automatizadas
+HU-04 · Editar producto,Story,"*Historia de usuario:* Como administrador del inventario, quiero modificar los datos de un producto, para corregir su información o actualizar su stock.
+
+h3. Criterios de aceptación
+* Al pulsar ""Editar"", los datos del producto se cargan en el formulario.
+* Al guardar con datos válidos, la tabla se actualiza y se muestra ""Producto actualizado correctamente"".
+* El stock acepta números enteros entre 0 y 10000.
+
+h3. Criterios de rechazo
+* Si se deja un campo vacío, se muestra ""Todos los campos son obligatorios"" y el producto no cambia.
+* Si el stock es menor a 0 o mayor a 10000, se muestra ""El stock debe ser un número entero entre 0 y 10000"" y el producto no cambia.
+
+h3. Casos de prueba automatizados (Selenium + C#)
+||Caso||Tipo||Descripción||
+|CP10|Camino feliz|Editar el stock de un producto|
+|CP11|Negativa|Guardar la edición con el nombre vacío|
+|CP12a-d|Límites|Stock -1, 0, 10000 y 10001|",selenium,pruebas-automatizadas
+HU-05 · Eliminar producto,Story,"*Historia de usuario:* Como administrador del inventario, quiero eliminar productos, para quitar del inventario los que ya no se venden.
+
+h3. Criterios de aceptación
+* Al pulsar ""Eliminar"" se pide confirmación.
+* Al confirmar, el producto desaparece de la tabla y se muestra ""Producto eliminado correctamente"".
+* Se puede eliminar cualquier producto de la lista, incluidos el primero y el último.
+
+h3. Criterios de rechazo
+* Si se cancela la confirmación, el producto no se elimina y la tabla no cambia.
+
+h3. Casos de prueba automatizados (Selenium + C#)
+||Caso||Tipo||Descripción||
+|CP13|Camino feliz|Eliminar un producto confirmando|
+|CP14|Negativa|Cancelar la eliminación|
+|CP15|Límites|Eliminar el primer y el último producto de la lista|",selenium,pruebas-automatizadas

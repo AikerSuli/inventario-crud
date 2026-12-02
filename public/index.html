@@ -3,17 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <title>Inventario</title>
-  <style>
-    body { font-family: Arial, sans-serif; margin: 40px; }
-    input { margin: 4px; padding: 6px; }
-    button { padding: 6px 10px; cursor: pointer; }
-    table { border-collapse: collapse; margin-top: 10px; }
-    th, td { border: 1px solid #ccc; padding: 8px 12px; text-align: left; }
-    th { background: #eee; }
-  </style>
+  <link rel="stylesheet" href="estilos.css">
+  <script>
+    // Si no ha iniciado sesión, lo manda a la página de login
+    if (!sessionStorage.getItem('usuario')) {
+      window.location.replace('login.html');
+    }
+  </script>
 </head>
 <body>
   <h1>Inventario de productos</h1>
+  <p>
+    <span id="bienvenida"></span>
+    <button id="btnSalir">Cerrar sesión</button>
+  </p>
 
   <h2 id="titulo">Agregar producto</h2>
   <form id="formulario">
@@ -21,8 +24,9 @@
     <input type="text" id="nombre" placeholder="Nombre">
     <input type="number" id="precio" placeholder="Precio" step="0.01">
     <input type="number" id="stock" placeholder="Stock">
-    <button type="submit">Guardar</button>
+    <button type="submit" id="btnGuardar">Guardar</button>
   </form>
+  <p id="mensaje"></p>
 
   <h2>Lista de productos</h2>
   <table>
@@ -41,22 +45,40 @@
   <script>
     let productos = [];
 
+    document.getElementById('bienvenida').textContent = 'Bienvenido, ' + sessionStorage.getItem('usuario');
+
+    document.getElementById('btnSalir').addEventListener('click', () => {
+      sessionStorage.removeItem('usuario');
+      window.location.href = 'login.html';
+    });
+
+    function mostrarMensaje(texto, tipo) {
+      const mensaje = document.getElementById('mensaje');
+      mensaje.textContent = texto;
+      mensaje.className = tipo;
+    }
+
     async function cargarProductos() {
       const respuesta = await fetch('/productos');
       productos = await respuesta.json();
 
       const tabla = document.getElementById('tabla');
+      if (productos.length === 0) {
+        tabla.innerHTML = '<tr><td colspan="5" id="sinProductos">No hay productos registrados</td></tr>';
+        return;
+      }
+
       tabla.innerHTML = '';
       productos.forEach(p => {
         tabla.innerHTML += `
-          <tr>
+          <tr id="fila-${p.id}">
             <td>${p.id}</td>
             <td>${p.nombre}</td>
-            <td>$${p.precio}</td>
+            <td>${p.precio}</td>
             <td>${p.stock}</td>
             <td>
-              <button onclick="editar(${p.id})">Editar</button>
-              <button onclick="eliminar(${p.id})">Eliminar</button>
+              <button class="btn-editar" onclick="editar(${p.id})">Editar</button>
+              <button class="btn-eliminar" onclick="eliminar(${p.id})">Eliminar</button>
             </td>
           </tr>`;
       });
@@ -77,12 +99,14 @@
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(producto)
       });
+      const resultado = await respuesta.json();
+
       if (!respuesta.ok) {
-        const error = await respuesta.json();
-        alert(error.mensaje);
+        mostrarMensaje(resultado.mensaje, 'error');
         return;
       }
 
+      mostrarMensaje(id ? 'Producto actualizado correctamente' : 'Producto creado correctamente', 'exito');
       document.getElementById('formulario').reset();
       document.getElementById('id').value = '';
       document.getElementById('titulo').textContent = 'Agregar producto';
@@ -100,7 +124,9 @@
 
     async function eliminar(id) {
       if (!confirm('¿Seguro que quieres eliminar este producto?')) return;
-      await fetch('/productos/' + id, { method: 'DELETE' });
+      const respuesta = await fetch('/productos/' + id, { method: 'DELETE' });
+      const resultado = await respuesta.json();
+      mostrarMensaje(resultado.mensaje, respuesta.ok ? 'exito' : 'error');
       cargarProductos();
     }
 
